@@ -1,0 +1,22 @@
+name: import-src
+on:
+  push:
+    branches: [ main ]
+permissions:
+  contents: write
+jobs:
+  import:
+    if: ${{ !contains(github.event.head_commit.message, 'Import source') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch source archive and commit
+        run: |
+          curl -fsSL -o /tmp/src.zip "https://aka.doubaocdn.com/s/SEseBLfFT2"
+          unzip -q -o /tmp/src.zip -d .
+          rm -rf .git/workflows-tmp
+          git config user.name "ali258369"
+          git config user.email "ali258369@users.noreply.github.com"
+          git add -A
+          git commit -m "Import source: 智能无线仪表 2.0 (alpha105, 开源脱敏版)" || true
+          git push
