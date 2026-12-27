@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 崩溃日志分享用：只暴露 files/crash 与 外部 files/crash 两个子目录，别的文件一概不对外 -->
+<paths>
+    <files-path name="crash_internal" path="crash/" />
+    <external-files-path name="crash_external" path="crash/" />
+    <!-- 连接日志导出用的子目录（只这一个，别的不对外） -->
+    <external-files-path name="logs_external" path="logs/" />
+</paths>

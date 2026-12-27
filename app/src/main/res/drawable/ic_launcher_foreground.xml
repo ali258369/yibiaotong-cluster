@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 启动图标前景：简化的码表指针（开源版用矢量图代替原来的位图图标） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF9A2E"
+        android:strokeWidth="5"
+        android:pathData="M30,76 A28,28 0 1,1 78,76" />
+    <path
+        android:fillColor="#FFC75E"
+        android:pathData="M52,52 L56,56 L70,36 L66,32 Z" />
+    <path
+        android:fillColor="#FF9A2E"
+        android:pathData="M50,72 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 动漫 MAGI 皮肤的占位立绘（原创矢量小图）：想换成自己的图，把这张删掉、放一张同名 PNG 到 drawable-nodpi/ 即可 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="189dp"
+    android:height="240dp"
+    android:viewportWidth="63"
+    android:viewportHeight="80">
+    <!-- 头发 -->
+    <path android:fillColor="#18968A" android:pathData="M14,10 h35 v14 h-35 z M11,18 h42 v22 h-42 z M16,38 h10 v14 h-10 z M37,38 h10 v14 h-10 z" />
+    <!-- 脸 -->
+    <path android:fillColor="#ECC4AA" android:pathData="M20,26 h22 v24 h-22 z" />
+    <!-- 刘海 -->
+    <path android:fillColor="#18968A" android:pathData="M18,22 h26 v7 h-26 z M22,28 h5 v5 h-5 z M34,28 h5 v7 h-5 z" />
+    <!-- 眼睛 -->
+    <path android:fillColor="#FFAA28" android:pathData="M23,37 h6 v4 h-6 z M33,37 h6 v4 h-6 z" />
+    <path android:fillColor="#1E140A" android:pathData="M25,38 h2 v2 h-2 z M35,38 h2 v2 h-2 z" />
+    <!-- 耳机 -->
+    <path android:fillColor="#C8CEDC" android:pathData="M15,28 h4 v10 h-4 z M43,28 h4 v10 h-4 z" />
+    <!-- 肩 / 胸前装甲 -->
+    <path android:fillColor="#46485E" android:pathData="M16,58 h31 v22 h-31 z" />
+    <path android:fillColor="#686C7E" android:pathData="M20,62 h23 v14 h-23 z" />
+    <path android:fillColor="#18968A" android:pathData="M28,66 h7 v6 h-7 z" />
+</vector>
